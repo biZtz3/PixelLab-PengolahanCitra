@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelLab - Pengolahan Citra Digital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">P</div>
+    <div><h1>PixelLab</h1><p>Nailah Tsabitah E ~ 2557051005</p></div>
+    <span class="student-tag">Projek Akhir Mata Kuliah Pengolahan Citra Digital</span>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="nav-label">MENU UTAMA</p>
+      <button class="nav-item active" data-page="dashboard">⌂ <span>Dashboard</span></button>
+      <p class="nav-label">PENGOLAHAN CITRA</p>
+      <button class="nav-item" data-page="color">◈ <span>Konversi Warna</span></button>
+      <button class="nav-item" data-page="arithmetic">＋ <span>Operasi Aritmetika</span></button>
+      <button class="nav-item" data-page="logical">⊗ <span>Operasi Logika</span></button>
+      <button class="nav-item" data-page="intensity">☼ <span>Operasi Intensitas</span></button>
+      <button class="nav-item" data-page="threshold">◐ <span>Thresholding</span></button>
+      <button class="nav-item" data-page="histogram">▥ <span>Histogram Citra</span></button>
+      <button class="nav-item" data-page="geometry">↗ <span>Transformasi Geometri</span></button>
+      <button class="nav-item" data-page="edge">⌁ <span>Deteksi Tepi</span></button>
+      <button class="nav-item" data-page="compression">▤ <span>Kompresi Citra</span></button>
+      <div class="sidebar-note"><strong>NPM</strong><br>2557051005<br><small>Fitur pilihan: Sobel &amp; Prewitt</small></div>
+    </aside>
+
+    <main class="main-content">
+      <section id="dashboard" class="page active">
+        <div class="page-heading"><div><p class="eyebrow">SELAMAT DATANG</p><h2>Pengolahan Citra Digital</h2><p class="muted">Aplikasi sederhana untuk mempelajari dan mencoba berbagai metode pengolahan citra.</p></div></div>
+        <div class="welcome-card">
+          <div><h3>Mulai dari sebuah gambar</h3><p>Unggah gambar untuk mengaktifkan fitur pengolahan. Gambar diproses langsung di browser dan tidak dikirim ke server.</p><label class="primary-btn upload-label">Pilih Gambar<input id="mainUpload" type="file" accept="image/*" hidden></label></div>
+          <div class="welcome-icon">▧</div>
+        </div>
+        <div class="section-title"><h3>Daftar Modul</h3><span class="muted">Pilih modul dari menu di samping</span></div>
+        <div class="module-grid">
+          <div class="module-card"><b>01</b><h3>Konversi Warna</h3><p>Grayscale, biner, HSV, dan YCbCr.</p></div>
+          <div class="module-card"><b>02</b><h3>Operasi Piksel</h3><p>Aritmetika, logika, intensitas, dan ambang.</p></div>
+          <div class="module-card"><b>03</b><h3>Histogram</h3><p>Visualisasi dan pengaturan distribusi intensitas.</p></div>
+          <div class="module-card"><b>04</b><h3>Geometri</h3><p>Translasi, rotasi, scaling, dan flipping.</p></div>
+          <div class="module-card"><b>05</b><h3>Deteksi Tepi</h3><p>Perbandingan operator Sobel dan Prewitt.</p></div>
+          <div class="module-card"><b>06</b><h3>Kompresi</h3><p>Simulasi JPEG dan RLE sederhana.</p></div>
+        </div>
+      </section>
+
+      <section id="workspace" class="page">
+        <div class="page-heading"><div><p class="eyebrow">MODUL PENGOLAHAN</p><h2 id="moduleTitle">Konversi Warna</h2><p class="muted" id="moduleDescription">Mengubah representasi warna pada citra.</p></div></div>
+        <div class="toolbar">
+          <label class="secondary-btn">Unggah gambar<input id="imageUpload" type="file" accept="image/*" hidden></label>
+          <span id="imageStatus" class="status">Belum ada gambar</span>
+          <button id="resetBtn" class="text-btn">Reset hasil</button>
+        </div>
+        <div class="workspace-grid">
+          <div class="image-panel"><div class="panel-heading"><h3>Gambar Asli</h3><span>Input</span></div><div class="canvas-wrap"><canvas id="sourceCanvas" width="500" height="350"></canvas><div id="sourcePlaceholder" class="placeholder">Unggah gambar untuk memulai</div></div></div>
+          <div class="image-panel"><div class="panel-heading"><h3>Hasil Pengolahan</h3><span>Output</span></div><div class="canvas-wrap"><canvas id="resultCanvas" width="500" height="350"></canvas><div id="resultPlaceholder" class="placeholder">Hasil akan tampil di sini</div></div></div>
+        </div>
+        <div class="control-panel"><div class="panel-heading"><h3 id="controlTitle">Pengaturan proses</h3><span id="controlHint">Pilih metode</span></div><div id="controls" class="controls"></div><div class="action-row"><button id="processBtn" class="primary-btn">Proses Citra</button><button id="downloadBtn" class="secondary-btn" disabled>Unduh Hasil</button></div><p id="resultInfo" class="result-info">Belum ada proses yang dijalankan.</p></div>
+        <div id="extraPanel" class="control-panel extra-panel hidden"></div>
+      </section>
+    </main>
+  </div>
+  <footer>PixelLab • Proyek Pengolahan Citra Digital • 2557051005</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

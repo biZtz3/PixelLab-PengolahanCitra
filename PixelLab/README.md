@@ -31,7 +31,6 @@ Aplikasi berjalan di browser dan pemrosesan utama dilakukan secara lokal menggun
 - Histogram matching menggunakan pencocokan cumulative distribution function (CDF) grayscale.
 - Adaptive thresholding menggunakan rata-rata lokal (integral image) dikurangi konstanta C.
 - Sobel dan Prewitt dihitung dengan kernel 3×3 dan magnitudo gradien.
-- JPEG memakai encoder JPEG bawaan browser melalui Canvas `toBlob`.
 - RLE pada aplikasi ini adalah simulasi pengukuran run-length atas urutan byte RGBA, bukan format file gambar RLE standar.
 
 ## Saran pengujian
